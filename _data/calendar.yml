@@ -1,23 +1,6 @@
 [
   {
     "image_path": null,
-    "alt": "BVG Praxistag Bus (A7)",
-    "title": "BVG Praxistag Bus (A7)",
-    "excerpt": null,
-    "url": "https://www.google.com/calendar/event?eid=NmNyYmw3bDFibm5hbWtkcjdwNjU3NjE0Z24gaGVtODcwZmZhMjFua2Y5MWE4bjA1bGxtc3NAZw",
-    "start": {
-      "date": null,
-      "date_time": "2026-11-23T08:30:00+01:00"
-    },
-    "end": {
-      "date": null,
-      "date_time": "2026-11-23T10:30:00+01:00"
-    },
-    "created": "2026-11-10T11:35:53.000Z",
-    "updated": "2026-11-21T08:18:57.243Z"
-  },
-  {
-    "image_path": null,
     "alt": "A5 - Besuch Bücherei Falkenhagener Feld (Zai+Hof)",
     "title": "A5 - Besuch Bücherei Falkenhagener Feld (Zai+Hof)",
     "excerpt": null,
@@ -100,5 +83,22 @@
     },
     "created": "2026-11-17T08:06:23.000Z",
     "updated": "2026-11-17T08:06:23.999Z"
+  },
+  {
+    "image_path": null,
+    "alt": "A8 - Besuch Holländer am Olympiastadion (Schlittschuhe laufen) (Ga+Burg)",
+    "title": "A8 - Besuch Holländer am Olympiastadion (Schlittschuhe laufen) (Ga+Burg)",
+    "excerpt": null,
+    "url": "https://www.google.com/calendar/event?eid=NTdqNjNxNzQ1OGlwOGVsZmJ1NzBrMGtxcnMgaGVtODcwZmZhMjFua2Y5MWE4bjA1bGxtc3NAZw",
+    "start": {
+      "date": null,
+      "date_time": "2026-12-08T08:30:00+01:00"
+    },
+    "end": {
+      "date": null,
+      "date_time": "2026-12-08T13:15:00+01:00"
+    },
+    "created": "2026-11-17T08:04:55.000Z",
+    "updated": "2026-11-17T08:04:55.365Z"
   }
 ]
