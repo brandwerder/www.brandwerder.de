@@ -1,40 +1,6 @@
 [
   {
     "image_path": null,
-    "alt": "A5 - Besuch Bücherei Falkenhagener Feld (Zai+Hof)",
-    "title": "A5 - Besuch Bücherei Falkenhagener Feld (Zai+Hof)",
-    "excerpt": null,
-    "url": "https://www.google.com/calendar/event?eid=NnJ1ZGVxaHVndjUyc3NyZWtwbW81dmNzb3AgaGVtODcwZmZhMjFua2Y5MWE4bjA1bGxtc3NAZw",
-    "start": {
-      "date": null,
-      "date_time": "2026-11-27T08:00:00+01:00"
-    },
-    "end": {
-      "date": null,
-      "date_time": "2026-11-27T13:00:00+01:00"
-    },
-    "created": "2026-11-13T08:53:41.000Z",
-    "updated": "2026-11-13T08:53:41.985Z"
-  },
-  {
-    "image_path": null,
-    "alt": "A3 - Paint your Style",
-    "title": "A3 - Paint your Style",
-    "excerpt": null,
-    "url": "https://www.google.com/calendar/event?eid=M2dvM3FydTU4Zzdkcm5jMTZuZmpqcXR2M3MgaGVtODcwZmZhMjFua2Y5MWE4bjA1bGxtc3NAZw",
-    "start": {
-      "date": null,
-      "date_time": "2026-11-27T08:15:00+01:00"
-    },
-    "end": {
-      "date": null,
-      "date_time": "2026-11-27T12:45:00+01:00"
-    },
-    "created": "2026-09-21T07:16:01.000Z",
-    "updated": "2026-11-10T11:34:34.996Z"
-  },
-  {
-    "image_path": null,
     "alt": "1. Lernentwicklungsgespräch (Kind+Elternteil), Kein Unterricht, BEB geöffnet",
     "title": "1. Lernentwicklungsgespräch (Kind+Elternteil), Kein Unterricht, BEB geöffnet",
     "excerpt": null,
@@ -100,5 +66,39 @@
     },
     "created": "2026-11-17T08:04:55.000Z",
     "updated": "2026-11-17T08:04:55.365Z"
+  },
+  {
+    "image_path": null,
+    "alt": "A3 - Besuch Staakentreff",
+    "title": "A3 - Besuch Staakentreff",
+    "excerpt": null,
+    "url": "https://www.google.com/calendar/event?eid=M2VqMWdnaDIybjJkOWZscGNwYjdubzVkOWggaGVtODcwZmZhMjFua2Y5MWE4bjA1bGxtc3NAZw",
+    "start": {
+      "date": null,
+      "date_time": "2026-12-10T10:00:00+01:00"
+    },
+    "end": {
+      "date": null,
+      "date_time": "2026-12-10T11:30:00+01:00"
+    },
+    "created": "2026-11-03T10:39:42.000Z",
+    "updated": "2026-11-03T10:39:42.615Z"
+  },
+  {
+    "image_path": null,
+    "alt": "A6 - Besuch Gartenarbeitsschule Hakenfelde ",
+    "title": "A6 - Besuch Gartenarbeitsschule Hakenfelde ",
+    "excerpt": null,
+    "url": "https://www.google.com/calendar/event?eid=MDFyMG9xdDFkdTk0ZnMwc2d1bTM1dWUyNzQgaGVtODcwZmZhMjFua2Y5MWE4bjA1bGxtc3NAZw",
+    "start": {
+      "date": null,
+      "date_time": "2026-12-11T08:00:00+01:00"
+    },
+    "end": {
+      "date": null,
+      "date_time": "2026-12-11T14:00:00+01:00"
+    },
+    "created": "2026-10-16T07:10:14.000Z",
+    "updated": "2026-10-16T07:10:14.967Z"
   }
 ]
