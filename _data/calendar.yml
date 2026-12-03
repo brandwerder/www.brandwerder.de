@@ -1,40 +1,6 @@
 [
   {
     "image_path": null,
-    "alt": "1. Lernentwicklungsgespräch (Kind+Elternteil), Kein Unterricht, BEB geöffnet",
-    "title": "1. Lernentwicklungsgespräch (Kind+Elternteil), Kein Unterricht, BEB geöffnet",
-    "excerpt": null,
-    "url": "https://www.google.com/calendar/event?eid=NXJqaWcycGszdjA4cmo4NWNwYWxicW40MTUgaGVtODcwZmZhMjFua2Y5MWE4bjA1bGxtc3NAZw",
-    "start": {
-      "date": "2026-12-01",
-      "date_time": null
-    },
-    "end": {
-      "date": "2026-12-02",
-      "date_time": null
-    },
-    "created": "2026-09-07T06:37:32.000Z",
-    "updated": "2026-11-03T10:41:25.725Z"
-  },
-  {
-    "image_path": null,
-    "alt": "4c - Besuch Shift Hockey Spandau (Zd+Bez)",
-    "title": "4c - Besuch Shift Hockey Spandau (Zd+Bez)",
-    "excerpt": null,
-    "url": "https://www.google.com/calendar/event?eid=MHRkMmhuZTlydGgybTRiOTVzbDhwMjdpNHYgaGVtODcwZmZhMjFua2Y5MWE4bjA1bGxtc3NAZw",
-    "start": {
-      "date": null,
-      "date_time": "2026-12-02T08:20:00+01:00"
-    },
-    "end": {
-      "date": null,
-      "date_time": "2026-12-02T13:00:00+01:00"
-    },
-    "created": "2026-11-10T11:33:31.000Z",
-    "updated": "2026-11-10T11:33:31.868Z"
-  },
-  {
-    "image_path": null,
     "alt": "6c - Besuch Holländer am Olympiastadion (Schlittschuhe laufen) (Coe+So)",
     "title": "6c - Besuch Holländer am Olympiastadion (Schlittschuhe laufen) (Coe+So)",
     "excerpt": null,
@@ -100,5 +66,39 @@
     },
     "created": "2026-10-16T07:10:14.000Z",
     "updated": "2026-10-16T07:10:14.967Z"
+  },
+  {
+    "image_path": null,
+    "alt": "A7 - Besuch Planetarium (Kik+Tau)",
+    "title": "A7 - Besuch Planetarium (Kik+Tau)",
+    "excerpt": null,
+    "url": "https://www.google.com/calendar/event?eid=NTFtZzhrNXAxYXE0bDRoZHN0NTNldHRmamcgaGVtODcwZmZhMjFua2Y5MWE4bjA1bGxtc3NAZw",
+    "start": {
+      "date": null,
+      "date_time": "2026-12-11T09:00:00+01:00"
+    },
+    "end": {
+      "date": null,
+      "date_time": "2026-12-11T14:00:00+01:00"
+    },
+    "created": "2026-11-10T11:31:15.000Z",
+    "updated": "2026-11-10T11:31:15.215Z"
+  },
+  {
+    "image_path": null,
+    "alt": "A3 - Besuch Staakentreff (Kun+Omar)",
+    "title": "A3 - Besuch Staakentreff (Kun+Omar)",
+    "excerpt": null,
+    "url": "https://www.google.com/calendar/event?eid=NWtucjY1ZWRzaTA2YXAyc2trbG0xZjIwZ2YgaGVtODcwZmZhMjFua2Y5MWE4bjA1bGxtc3NAZw",
+    "start": {
+      "date": null,
+      "date_time": "2026-12-17T09:00:00+01:00"
+    },
+    "end": {
+      "date": null,
+      "date_time": "2026-12-17T11:30:00+01:00"
+    },
+    "created": "2026-11-10T11:25:45.000Z",
+    "updated": "2026-11-10T11:25:45.700Z"
   }
 ]
