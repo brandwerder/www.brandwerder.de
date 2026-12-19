@@ -1,40 +1,6 @@
 [
   {
     "image_path": null,
-    "alt": "A3 - Besuch Staakentreff (Kun+Omar)",
-    "title": "A3 - Besuch Staakentreff (Kun+Omar)",
-    "excerpt": null,
-    "url": "https://www.google.com/calendar/event?eid=NWtucjY1ZWRzaTA2YXAyc2trbG0xZjIwZ2YgaGVtODcwZmZhMjFua2Y5MWE4bjA1bGxtc3NAZw",
-    "start": {
-      "date": null,
-      "date_time": "2026-12-18T09:00:00+01:00"
-    },
-    "end": {
-      "date": null,
-      "date_time": "2026-12-18T11:30:00+01:00"
-    },
-    "created": "2026-11-10T11:25:45.000Z",
-    "updated": "2026-12-11T06:28:47.976Z"
-  },
-  {
-    "image_path": null,
-    "alt": "6b - Besuch Deutschlandmuseum (M.-D.+Kroe) ",
-    "title": "6b - Besuch Deutschlandmuseum (M.-D.+Kroe) ",
-    "excerpt": null,
-    "url": "https://www.google.com/calendar/event?eid=MXJkM21hOGd2NnNxOWk0MHFnM3R2dGtzMjEgaGVtODcwZmZhMjFua2Y5MWE4bjA1bGxtc3NAZw",
-    "start": {
-      "date": null,
-      "date_time": "2026-12-18T09:15:00+01:00"
-    },
-    "end": {
-      "date": null,
-      "date_time": "2026-12-18T13:15:00+01:00"
-    },
-    "created": "2026-12-07T09:03:21.000Z",
-    "updated": "2026-12-07T09:03:21.411Z"
-  },
-  {
-    "image_path": null,
     "alt": "A4 - Besuch Bibliothek Spandau",
     "title": "A4 - Besuch Bibliothek Spandau",
     "excerpt": null,
@@ -100,5 +66,39 @@
     },
     "created": "2026-11-11T05:45:54.000Z",
     "updated": "2026-11-11T05:45:54.996Z"
+  },
+  {
+    "image_path": null,
+    "alt": "2. Lernentwicklungsgesräch (Kind+Elternteil), Kein Unterricht, BEB geöffnet",
+    "title": "2. Lernentwicklungsgesräch (Kind+Elternteil), Kein Unterricht, BEB geöffnet",
+    "excerpt": null,
+    "url": "https://www.google.com/calendar/event?eid=NzZuMWdncGd1bWJkaDdja2ZyMjNqdXRhdmcgaGVtODcwZmZhMjFua2Y5MWE4bjA1bGxtc3NAZw",
+    "start": {
+      "date": "2027-03-30",
+      "date_time": null
+    },
+    "end": {
+      "date": "2027-03-31",
+      "date_time": null
+    },
+    "created": "2026-09-07T06:39:44.000Z",
+    "updated": "2026-09-07T06:39:44.667Z"
+  },
+  {
+    "image_path": null,
+    "alt": "Schulfest",
+    "title": "Schulfest",
+    "excerpt": null,
+    "url": "https://www.google.com/calendar/event?eid=MzNubHRqMjdwaDFrMmUxa3VoY2I0Y2Z2MTIgaGVtODcwZmZhMjFua2Y5MWE4bjA1bGxtc3NAZw",
+    "start": {
+      "date": null,
+      "date_time": "2027-06-25T15:00:00+02:00"
+    },
+    "end": {
+      "date": null,
+      "date_time": "2027-06-25T17:30:00+02:00"
+    },
+    "created": "2026-09-07T06:41:05.000Z",
+    "updated": "2026-09-07T06:41:05.600Z"
   }
 ]
